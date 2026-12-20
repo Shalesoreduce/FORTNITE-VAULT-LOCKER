@@ -16,7 +16,7 @@
 
 <img src="https://img.shields.io/badge/GAME-FORTNITE-2457A6?style=flat-square&logo=epicgames&logoColor=white" />
 <img src="https://img.shields.io/badge/PLATFORM-PC-101820?style=flat-square&logo=windows&logoColor=white" />
-<img src="https://img.shields.io/badge/UPDecember 19, 2026D-2026-00C8FF?style=flat-square" />
+<img src="https://img.shields.io/badge/UPDecember 20, 2026D-2026-00C8FF?style=flat-square" />
 
 </div>
 
@@ -97,7 +97,7 @@ https://pixotrue.com/
 | Platform | PC |
 | Category | Gaming / Tools |
 | Project year | 2026 |
-| Last update | December 19, 2026 |
+| Last update | December 20, 2026 |
 
 ---
 
